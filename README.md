@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72/warcomander/sorry-late-one-line-8da1ef72/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72)
 [![reward](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72/warcomander/sorry-late-one-line-8da1ef72/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72)
 
-A one-line excuse for a late reply: the reply was typed, softened so it would sound less eager, and edited down to nothing over two days. The program writes that excuse (104 characters) to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (falling back to `/output/entry.txt`).
+Missing the Other Ha — a one-line excuse for a late reply: a laugh was trimmed from 'haha' to 'ha' so it would not seem too keen, and the missing half was mourned for two days. The program writes that excuse (104 characters) to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (falling back to `/output/entry.txt`).
 
 ## Run it
 

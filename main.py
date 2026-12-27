@@ -1,34 +1,27 @@
 #!/usr/bin/env python3
-"""Edited Down to Nothing.
+"""Missing the Other Ha.
 
-The excuse: a reply that was typed on time, then softened again and
-again so it would not sound eager, until two days later there was
-nothing left of it to send. One line, written to entry.txt.
+A laugh trimmed by half to look less keen, then mourned for two days:
+the smallest possible edit with the longest possible hangover. This
+program delivers that confession as a single line in entry.txt.
 """
 
 import os
+from pathlib import Path
 
-LATE_REPLY_EXCUSE = (
-    "Sorry, I typed the reply, went to make it sound less eager, "
-    "and edited it down to nothing over two days."
-)
+CONFESSION = "Sorry, I typed 'haha', cut it to 'ha' so I wouldn't seem keen, then spent two days missing the other ha."
 
 
-def choose_output_directory() -> str:
-    """The grader names its directory; /output is the plain fallback."""
-    return os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
+def main() -> None:
+    if not 1 <= len(CONFESSION) <= 160:
+        raise ValueError(f"entry must be 1-160 characters, got {len(CONFESSION)}")
+    if "\n" in CONFESSION or CONFESSION != CONFESSION.strip():
+        raise ValueError("entry must be one trimmed line")
 
-
-def write_excuse() -> None:
-    # Contest guard: one line, 1-160 characters, never only whitespace.
-    assert 1 <= len(LATE_REPLY_EXCUSE) <= 160, len(LATE_REPLY_EXCUSE)
-    assert LATE_REPLY_EXCUSE.strip() == LATE_REPLY_EXCUSE
-    directory = choose_output_directory()
-    os.makedirs(directory, exist_ok=True)
-    destination = os.path.join(directory, "entry.txt")
-    with open(destination, "w", encoding="utf-8", newline="\n") as handle:
-        handle.write(LATE_REPLY_EXCUSE)
+    out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "entry.txt").write_text(CONFESSION, encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
-    write_excuse()
+    main()
